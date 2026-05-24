@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>Энциклопедия персонажей</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Энциклопедия персонажей</h1>
+            <p class="subtitle">Исследуйте удивительных персонажей из разных вселенных</p>
+        </header>
+        
+        <main>
+            <section class="character-display-section">
+                <h2>Персонажи</h2>
+                <div id="char_container" class="character-container">
+                    <div class="placeholder">
+                        <div class="placeholder-icon">👤</div>
+                        <p>Выберите персонажа, чтобы увидеть его описание</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="character-selection-section">
+                <h3>Выбери персонажа</h3>
+                <div class="button-container">
+                    <button class="character-btn sonic-btn" onclick="set_character(sonic)">
+                        <span class="btn-icon">🦔</span>
+                        <span class="btn-text">Соник</span>
+                    </button>
+                    <button class="character-btn onizuka-btn" onclick="set_character(onizuka)">
+                        <span class="btn-icon">👨‍🏫</span>
+                        <span class="btn-text">Онидзука</span>
+                    </button>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>Создано с ❤️ для любителей персонажей</p>
+        </footer>
+    </div>
+</body>
+</html>
